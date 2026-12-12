@@ -1,0 +1,2 @@
+let F=require('fs'),e=process.env,f=F.readdirSync(e.MAKEFUN_INPUT_DIR)[0];
+F.writeFileSync(e.MAKEFUN_OUTPUT_DIR+'/'+f.replace('in','out'),F.readFileSync(e.MAKEFUN_INPUT_DIR+'/'+f,'utf8').split('\n').slice(1).join('\n').replace(/(\w)\1*/g,(m,b)=>m.length+b))
