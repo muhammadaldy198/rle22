@@ -1,0 +1,1 @@
+f=require('fs').readdirSync(process.env.MAKEFUN_INPUT_DIR)[0],require('fs').writeFileSync(process.env.MAKEFUN_OUTPUT_DIR+'/'+f.replace('in','out'),require('fs').readFileSync(process.env.MAKEFUN_INPUT_DIR+'/'+f,'utf8').split('\n').slice(1).join('\n').replace(/(.)\1*/g,m=>m.length+m[0]))
